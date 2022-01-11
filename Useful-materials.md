@@ -5,8 +5,9 @@ IRC description:
 * http://se.inf.ethz.ch/student_projects/fabian_gremper/Report.pdf
 
 Client for testing: http://limechat.net/mac/
+
 How to use poll function https://www.ibm.com/docs/en/i/7.4?topic=designs-using-poll-instead-select
 
 ### Some reps to refer
-https://github.com/kirabin/ft_irc
-https://github.com/markveligod/ft_irc
+* https://github.com/kirabin/ft_irc
+* https://github.com/markveligod/ft_irc
