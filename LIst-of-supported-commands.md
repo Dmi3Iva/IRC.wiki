@@ -1,44 +1,44 @@
 # List of all messages from [rfc1459](https://datatracker.ietf.org/doc/html/rfc1459)
 
-User modes
-Topic message
-Names message
-List message
-Invite message
-Kick message
+* User modes
+* Topic message
+* Names message
+* List message
+* Invite message
+* Kick message
 
-Server queries and commands
-Version message
-Stats message
-Links message 
-Time message
+* Server queries and commands
+* Version message
+* Stats message
+* Links message 
+* Time message
 
-Connect message
-Trace message
-Admin message
-Info message
-ending messages
-Private messages
-Notice messages
+* Connect message
+* Trace message
+* Admin message
+* Info message
+* ending messages
+* Private messages
+* Notice messages
 
-User-based queries
- Who query
- Whois query
- Whowas message
+* User-based queries
+*  Who query
+*  Whois query
+*  Whowas message
 
-Miscellaneous messages
- Kill message
- Ping message
- Pong message
- Error message
+* Miscellaneous messages
+*  Kill message
+*  Ping message
+*  Pong message
+*  Error message
 
-OPTIONAL MESSAGES 
- Away message    
- Rehash command    
- Restart command    
+* OPTIONAL MESSAGES 
+*  Away message    
+*  Rehash command    
+*  Restart command    
 
-Summon message    
-Users message    
- Operwall command    
- Userhost message    
- Ison message
+* Summon message    
+* Users message    
+*  Operwall command    
+*  Userhost message    
+*  Ison message
