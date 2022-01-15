@@ -1,4 +1,12 @@
-# List of all messages from [rfc1459](https://datatracker.ietf.org/doc/html/rfc1459)
+### Command marks with:
+
+**Bold text - implement**
+
+_emphasis text - don't implement_
+
+regular text - undecided to implement or not
+
+# List of all messages from [rfc1459](https://datatracker.ietf.org/doc/html/rfc1459) 
 
 * User modes
 * Topic message
