@@ -17,9 +17,13 @@ regular text - undecided to implement or not
 * **Quit message**
 * **Server Quit message**
 
-***
+### Channel operations
 
-* User modes
+* **Join message**
+* **Part message**
+* Mode message
+* * Channel modes
+* * User modes
 * Topic message
 * Names message
 * List message
@@ -29,7 +33,8 @@ regular text - undecided to implement or not
 ***
 
 
-* Server queries and commands
+### Server queries and commands
+
 * Version message
 * Stats message
 * Links message 
@@ -38,32 +43,35 @@ regular text - undecided to implement or not
 * Trace message
 * Admin message
 * Info message
-* ending messages
-* Private messages
+
+***
+
+### Sending messages
+* **Private messages**
 * **Notice messages**
 
 ***
-* User-based queries
+
+### User-based queries
 *  Who query
 *  Whois query
 *  Whowas message
 
 ***
-* Miscellaneous messages
+
+### Miscellaneous messages
 *  **Kill message**
 *  Ping message
 *  Pong message
 *  **Error message**
 
 ***
-* OPTIONAL MESSAGES 
-*  Away message    
-*  Rehash command    
-*  Restart command    
-
-***
+### OPTIONAL MESSAGES 
+* Away message    
+* Rehash command    
+* Restart command    
 * Summon message    
 * Users message    
-*  Operwall command    
-*  Userhost message    
-*  Ison message
+* Operwall command    
+* Userhost message    
+* Ison message
