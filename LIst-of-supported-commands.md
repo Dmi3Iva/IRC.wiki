@@ -12,7 +12,7 @@ regular text - undecided to implement or not
 * Password message ✅
 * Nickname message ✅
 * User message ✅
-* Server message
+* Server message ❌ 
 * Operator message
 * Quit message ✅
 * Server Quit message ✅
