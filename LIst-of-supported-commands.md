@@ -7,12 +7,14 @@
 * Invite message
 * Kick message
 
+***
+
+
 * Server queries and commands
 * Version message
 * Stats message
 * Links message 
 * Time message
-
 * Connect message
 * Trace message
 * Admin message
@@ -21,22 +23,26 @@
 * Private messages
 * Notice messages
 
+***
 * User-based queries
 *  Who query
 *  Whois query
 *  Whowas message
 
+***
 * Miscellaneous messages
 *  Kill message
 *  Ping message
 *  Pong message
 *  Error message
 
+***
 * OPTIONAL MESSAGES 
 *  Away message    
 *  Rehash command    
 *  Restart command    
 
+***
 * Summon message    
 * Users message    
 *  Operwall command    
