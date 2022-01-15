@@ -1,26 +1,26 @@
 ## Command marks with:
 
-**Bold text - implement**
+CMD ✅  - implement 
 
-_emphasis text - don't implement_
+CMD ❌  -  don't implement_
 
 regular text - undecided to implement or not
 
 ## List of all messages from [rfc1459](https://datatracker.ietf.org/doc/html/rfc1459) 
 
 ### Connection Registration
-* **Password message**
-* **Nickname message**
-* **User message**
+* Password message ✅
+* Nickname message ✅
+* User message ✅
 * Server message
 * Operator message
-* **Quit message**
-* **Server Quit message**
+* Quit message ✅
+* Server Quit message ✅
 
 ### Channel operations
 
-* **Join message**
-* **Part message**
+* Join message ✅
+* Part message ✅
 * Mode message
 * * Channel modes
 * * User modes
@@ -28,7 +28,7 @@ regular text - undecided to implement or not
 * Names message
 * List message
 * Invite message
-* **Kick message**
+* Kick message ✅
 
 ***
 
@@ -47,8 +47,8 @@ regular text - undecided to implement or not
 ***
 
 ### Sending messages
-* **Private messages**
-* **Notice messages**
+* Private messages ✅
+* Notice messages ✅
 
 ***
 
@@ -60,10 +60,10 @@ regular text - undecided to implement or not
 ***
 
 ### Miscellaneous messages
-*  **Kill message**
+*  Kill message ✅
 *  Ping message
 *  Pong message
-*  **Error message**
+*  Error message ✅
 
 ***
 ### OPTIONAL MESSAGES 
