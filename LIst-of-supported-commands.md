@@ -1,50 +1,44 @@
+# List of all messages from [rfc1459](https://datatracker.ietf.org/doc/html/rfc1459)
 
+User modes
+Topic message
+Names message
+List message
+Invite message
+Kick message
 
-Join message .......................................   19
-         4.2.2 Part message .......................................   20
-         4.2.3 Mode message .......................................   21
-            4.2.3.1 Channel modes .................................   21
-            4.2.3.2 User modes ....................................   22
-         4.2.4 Topic message ......................................   23
-         4.2.5 Names message ......................................   24
-         4.2.6 List message .......................................   24
-         4.2.7 Invite message .....................................   25
-         4.2.8 Kick message .......................................   25
-      4.3 Server queries and commands .............................   26
-         4.3.1 Version message ....................................   26
-         4.3.2 Stats message ......................................   27
-         4.3.3 Links message ......................................   28
-         4.3.4 Time message .......................................   29
-         4.3.5 Connect message ....................................   29
-         4.3.6 Trace message ......................................   30
-         4.3.7 Admin message ......................................   31
-         4.3.8 Info message .......................................   31
-      4.4 Sending messages ........................................   32
-         4.4.1 Private messages ...................................   32
-         4.4.2 Notice messages ....................................   33
-      4.5 User-based queries ......................................   33
-         4.5.1 Who query ..........................................   33
-         4.5.2 Whois query ........................................   34
-         4.5.3 Whowas message .....................................   35
-      4.6 Miscellaneous messages ..................................   35
-         4.6.1 Kill message .......................................   36
-         4.6.2 Ping message .......................................   37
-         4.6.3 Pong message .......................................   37
-         4.6.4 Error message ......................................   38
-   5. OPTIONAL MESSAGES ...........................................   38
-      5.1 Away message ............................................   38
-      5.2 Rehash command ..........................................   39
-      5.3 Restart command .........................................   39
+Server queries and commands
+Version message
+Stats message
+Links message 
+Time message
 
+Connect message
+Trace message
+Admin message
+Info message
+ending messages
+Private messages
+Notice messages
 
+User-based queries
+ Who query
+ Whois query
+ Whowas message
 
-Oikarinen & Reed                                                [Page 2]
+Miscellaneous messages
+ Kill message
+ Ping message
+ Pong message
+ Error message
 
-RFC 1459              Internet Relay Chat Protocol              May 1993
+OPTIONAL MESSAGES 
+ Away message    
+ Rehash command    
+ Restart command    
 
-
-      5.4 Summon message ..........................................   40
-      5.5 Users message ...........................................   40
-      5.6 Operwall command ........................................   41
-      5.7 Userhost message ........................................   42
-      5.8 Ison message
+Summon message    
+Users message    
+ Operwall command    
+ Userhost message    
+ Ison message
