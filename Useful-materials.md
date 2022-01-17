@@ -3,6 +3,7 @@ IRC standard https://datatracker.ietf.org/doc/html/rfc1459
 IRC description:
 * http://chi.cs.uchicago.edu/chirc/index.html
 * http://se.inf.ethz.ch/student_projects/fabian_gremper/Report.pdf
+* replies http://libircclient.sourceforge.net/group__rfcnumbers.html
 
 Client for testing: http://limechat.net/mac/
 
