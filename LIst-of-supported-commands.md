@@ -21,13 +21,13 @@ regular text - undecided to implement or not
 
 * Join message ✅
 * Part message ✅
-* Mode message
-* * Channel modes
-* * User modes
-* Topic message
-* Names message
-* List message
-* Invite message
+* Mode message ✅
+* * Channel modes ✅
+* * User modes ✅
+* Topic message ✅
+* Names message ✅
+* List message ✅
+* Invite message ✅
 * Kick message ✅
 
 ***
@@ -53,7 +53,7 @@ regular text - undecided to implement or not
 ***
 
 ### User-based queries
-*  Who query
+*  Who query ✅
 *  Whois query
 *  Whowas message
 
@@ -62,7 +62,7 @@ regular text - undecided to implement or not
 ### Miscellaneous messages
 *  Kill message ✅
 *  Ping message
-*  Pong message
+*  Pong message ✅
 *  Error message ✅
 
 ***
