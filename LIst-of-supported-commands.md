@@ -55,18 +55,18 @@ regular text - undecided to implement or not
 ### User-based queries
 *  Who query ✅
 *  Whois query
-*  Whowas message
+*  Whowas message ❌ 
 
 ***
 
 ### Miscellaneous messages
 *  Kill message ✅
-*  Ping message
+*  Ping message ❌ 
 *  Pong message ✅
-*  Error message ✅
+*  Error message ❌ 
 
 ***
-### OPTIONAL MESSAGES 
+### OPTIONAL MESSAGES ❌ 
 * Away message    
 * Rehash command    
 * Restart command    
