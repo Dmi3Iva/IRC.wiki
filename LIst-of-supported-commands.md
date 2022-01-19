@@ -60,7 +60,7 @@ regular text - undecided to implement or not
 ***
 
 ### Miscellaneous messages
-*  Kill message ✅
+*  Kill message ❌
 *  Ping message ❌ 
 *  Pong message ✅
 *  Error message ❌ 
