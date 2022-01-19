@@ -13,7 +13,7 @@ regular text - undecided to implement or not
 * Nickname message ✅
 * User message ✅
 * Server message ❌ 
-* Operator message
+* Operator message ✅
 * Quit message ✅
 * Server Quit message ✅
 
@@ -33,7 +33,7 @@ regular text - undecided to implement or not
 ***
 
 
-### Server queries and commands
+### Server queries and commands ❌
 
 * Version message
 * Stats message
@@ -54,7 +54,7 @@ regular text - undecided to implement or not
 
 ### User-based queries
 *  Who query ✅
-*  Whois query
+*  Whois query ✅
 *  Whowas message ❌ 
 
 ***
