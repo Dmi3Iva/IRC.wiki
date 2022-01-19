@@ -15,7 +15,7 @@ regular text - undecided to implement or not
 * Server message ❌ 
 * Operator message ✅
 * Quit message ✅
-* Server Quit message ✅
+* Server Quit message ❌
 
 ### Channel operations
 
